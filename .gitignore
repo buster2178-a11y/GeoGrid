@@ -1,0 +1,13 @@
+# Build outputs (the packaged geogrid.z64 at the repo root is kept)
+build/
+*.elf
+*.o
+*.dfs
+
+# Host caches
+__pycache__/
+*.pyc
+
+# Editor / agent state
+.freebuff/
+.cloud-attachments/
